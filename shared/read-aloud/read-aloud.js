@@ -80,7 +80,7 @@
     ].join("\n");
 
     var PANEL =
-        '<div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>' +
+        '<div class="ora-kicker">&#128266; READ ALOUD &middot; LISTEN TO THIS PAGE</div>' +
         '<div class="ora-controls">' +
           '<button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>' +
           '<button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>' +
